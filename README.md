@@ -1,6 +1,3 @@
-Me when a gane on My Steam wishlist i will 100% never play, gets on a 5% sale:
-<img width="344" height="322" alt="image" src="https://github.com/user-attachments/assets/b5351d8c-4377-49f3-802b-42f401812083" />
-
 # About Me:
 Technology and software have fascinated me for years, and it was very clear to me a long time ago, that I wanted to pursue a career in this field.
 
