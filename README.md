@@ -19,3 +19,6 @@ Technology and software have fascinated me for years, and it was very clear to m
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=worstdevww&label=Profile%20views&color=ff0000&style=flat" alt="worstdevww" /> </p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+![Cat dancing](https://media1.tenor.com/m/xIRbQ2r63cEAAAAd/cat-cat-dance.gif)
+
