@@ -20,5 +20,6 @@ Technology and software have fascinated me for years, and it was very clear to m
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
-![Me when a game on my steam wishlist i will 100% never play gets a 5% sale.](https://media1.tenor.com/m/xIRbQ2r63cEAAAAd/cat-cat-dance.gif)
-
+<p align="center">
+  <img src="https://c.tenor.com/y7U_xG2YJw0AAAAC/tenor.gif" width="100%" alt="Banner">
+</p>
